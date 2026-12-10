@@ -22,5 +22,5 @@ Same task config (environment, controller), same number of training episodes, 3 
 |  |  | SAC (vanilla) | 999 | 0% / 0% / 0% | **0% ± 0%** | 4.64 ± 2.91 | 0% |
 | Door | Door_omx | rlwp (omx_door) | 599 | 100% / 100% / 100% | **100% ± 0%** | 60.06 ± 0.07 | 100% |
 |  |  | PPO-wp | 599 | 0% / 0% / 0% | **0% ± 0%** | 22.69 ± 0.25 | 0% |
-|  |  | PPO (vanilla) | 599 | 0% / 0% | **0% ± 0%** | 19.48 ± 1.29 | 0% |
+|  |  | PPO (vanilla) | 599 | 0% / 0% / 0% | **0% ± 0%** | 17.55 ± 2.92 | 0% |
 |  |  | SAC (vanilla) | 599 | 1% / 0% / 0% | **0% ± 0%** | 13.42 ± 2.21 | 24% |
