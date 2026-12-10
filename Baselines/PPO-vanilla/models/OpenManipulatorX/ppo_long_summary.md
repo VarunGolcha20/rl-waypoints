@@ -3,7 +3,7 @@
 Low-level actions every step (100 steps per episode), rlwp's environments.
 Original hyperparameters. Stop rule: every 500 episodes the policy mean is evaluated on 50 episodes;
 a run stops at 50% or after 20000 episodes. Budget / final evaluations: 100 episodes, seed 1000+s.
-Queue: omp_tools/run_baselines_queue.sh, code 008805f. Updated 2026-12-10 21:50:58.
+Queue: omp_tools/run_baselines_queue.sh, code 008805f. Updated 2026-12-10 21:55:58.
 
 | task | rlwp: episodes, eval success | PPO (vanilla) run | episodes trained | eval at rlwp's budget | learned (eval >= 50%) at episode | best periodic eval (episode) | last periodic eval | final eval, 100 episodes |
 |---|---|---|---|---|---|---|---|---|
@@ -13,11 +13,12 @@ Queue: omp_tools/run_baselines_queue.sh, code 008805f. Updated 2026-12-10 21:50:
 | Stack (rel env) | 799, 100% | ppo_long_stack_s0 | 18284 | 0% | no, stopped early at 18284 | 0% (500) | 0% | 0%, reward 14.4 |
 |  |  | ppo_long_stack_s1 | 17557 | 0% | no, stopped early at 17557 | 0% (500) | 0% | 0%, reward 14.8 |
 |  |  | ppo_long_stack_s2 | 17200 | 0% | no, stopped early at 17200 | 0% (500) | 0% | 0%, reward 16.4 |
-| NutAssembly | 699, 88% | ppo_long_nut_s0 | 7902 | 0% | not yet | 0% (500) | 0% | - |
-|  |  | ppo_long_nut_s1 | 8678 | 0% | not yet | 0% (500) | 0% | - |
-|  |  | ppo_long_nut_s2 | 8483 | 0% | not yet | 0% (500) | 0% | - |
-| PickPlace (can) | 999, 49% | ppo_long_pickplace_s0 | 8339 | 0% | not yet | 0% (500) | 0% | - |
-|  |  | ppo_long_pickplace_s1 | 8317 | 0% | not yet | 0% (500) | 0% | - |
-|  |  | ppo_long_pickplace_s2 | 7565 | 0% | not yet | 0% (500) | 0% | - |
-| Door | 599, 100% | ppo_long_door_s0 | 1550 | 0% | not yet | 0% (500) | 0% | - |
+| NutAssembly | 699, 88% | ppo_long_nut_s0 | 7971 | 0% | not yet | 0% (500) | 0% | - |
+|  |  | ppo_long_nut_s1 | 8754 | 0% | not yet | 0% (500) | 0% | - |
+|  |  | ppo_long_nut_s2 | 8509 | 0% | not yet | 0% (500) | 0% | - |
+| PickPlace (can) | 999, 49% | ppo_long_pickplace_s0 | 8416 | 0% | not yet | 0% (500) | 0% | - |
+|  |  | ppo_long_pickplace_s1 | 8403 | 0% | not yet | 0% (500) | 0% | - |
+|  |  | ppo_long_pickplace_s2 | 7642 | 0% | not yet | 0% (500) | 0% | - |
+| Door | 599, 100% | ppo_long_door_s0 | 1659 | 0% | not yet | 0% (500) | 0% | - |
+|  |  | ppo_long_door_s1 | 105 | - | not yet | - | - | - |
 
